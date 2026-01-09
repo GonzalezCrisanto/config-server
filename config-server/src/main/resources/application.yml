@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/GonzalezCrisanto/repo-config-server.git
+          default-label: master
+          search-paths: config-data
+          username: GonzalezCrisanto
+          password: ${GIT_PASSWORD}
